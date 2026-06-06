@@ -1,0 +1,23 @@
+{
+  "baseline": {
+    "audio": 1.0,
+    "visual": 0.725,
+    "late_0.7": 1.0,
+    "late_0.5": 0.975,
+    "early": 0.05
+  },
+  "optimized": {
+    "audio": 1.0,
+    "visual": 0.9875,
+    "w_audio=0.3": 1.0,
+    "w_audio=0.4": 1.0,
+    "w_audio=0.5": 1.0,
+    "w_audio=0.6": 1.0,
+    "w_audio=0.7": 1.0,
+    "w_audio=0.8": 1.0,
+    "early_v2": 0.9875
+  },
+  "best_late_weight": "w_audio=0.3",
+  "best_ef_model": "logreg",
+  "test_set_size": 80
+}
